@@ -3,7 +3,7 @@ cntlm
 cntlm*.exe
 cntlm*.zip
 cntlm*.rpm
-cntlm*.deb
+#cntlm*.deb
 cntlm*.tar.gz
 /configure-stamp
 /config/config.h
